@@ -43,9 +43,9 @@ Estou sempre aberto a aprender, experimentar novas tecnologias e transformar con
 
 ### 📫 Contato
 
-- **GitHub:** [github.com/SEU-USUARIO](https://github.com/SEU-USUARIO)
-- **LinkedIn:** [linkedin.com/in/SEU-USUARIO](https://www.linkedin.com/in/SEU-USUARIO)
-- **E-mail:** seuemail@email.com
+- **GitHub:** [https://github.com/R4f43lXD0102/Rafael](https://github.com/R4f43lXD0102/Rafael)
+- **LinkedIn:** [https://www.linkedin.com/in/rafael-lins-639a26436/](https://www.linkedin.com/in/rafael-lins-639a26436/)
+- **E-mail:** rafaellins5424@gmail.com
 
 ---
 
